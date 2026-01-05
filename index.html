@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signature One</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.jpeg">
+</head>
+
+<body>
+
+<!-- ================= SITE HEADER ================= -->
+  <header class="header">
+    <div class="nav-container">
+
+<!-- Logo Section (LEFT) -->
+<a href="index.html" class="logo-content">
+  <img src="clear logo.png" alt="Signature One Contracting Logo" class="logo-img">
+  <span class="business-name">Signature-One-Contracting</span>
+</a>
+
+
+      <!-- Desktop Navigation (CENTER) -->
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about us.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Phone + CTA Section (RIGHT) -->
+      <div class="right-section">
+        <a href="tel:6475090653" class="phone-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          (647) 509-0653
+        </a>
+
+        <a href="contact.html" class="nav-cta">Book Now</a>
+      </div>
+
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- Mobile Overlay -->
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about us.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <a href="contact.html" class="mobile-cta">Book Now</a>
+  </div>
+<!-- ================= END SITE HEADER ================= -->
+
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="hero-container">
+
+    <div class="hero-accent"></div>
+
+    <h1>
+      Building Dreams Into Reality
+      <span class="highlight">One Signature Project at a Time</span>
+    </h1>
+
+    <p class="hero-subtext">
+      From custom luxury homes to legal basement suites and complete renovations,
+      we deliver exceptional craftsmanship with uncompromising attention to detail.
+    </p>
+
+    <div class="hero-ctas">
+      <a href="contact.html" class="btn-primary">START YOUR PROJECT</a>
+      <a href="portfolio.html" class="btn-secondary">VIEW OUR WORK</a>
+    </div>
+
+    <div class="hero-trust">
+      <div class="trust-items">
+        <div class="trust-item">
+          <span class="trust-number">13+</span>
+          <span class="trust-label">Years Experience</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-number">200+</span>
+          <span class="trust-label">Projects Completed</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-number">100%</span>
+          <span class="trust-label">Client Satisfaction</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- ================= END HERO ================= -->
+
+<!-- ================= Trust Bar Section ================= -->
+<section class="trust-bar">
+  <div class="trust-bar-container">
+
+    <div class="trust-bar-item">
+      <div class="trust-icon">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none"
+          stroke="#C9A961" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+        </svg>
+      </div>
+      <div class="trust-bar-content">
+        <h3>5-Star Rated</h3>
+        <p>Consistently top-rated on Google</p>
+      </div>
+    </div>
+
+    <div class="trust-bar-item">
+      <div class="trust-icon">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none"
+          stroke="#C9A961" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        </svg>
+      </div>
+      <div class="trust-bar-content">
+        <h3>Fully Licensed & Insured</h3>
+        <p>Complete peace of mind for your project</p>
+      </div>
+    </div>
+
+    <div class="trust-bar-item">
+      <div class="trust-icon">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none"
+          stroke="#C9A961" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+          <polyline points="22 4 12 14.01 9 11.01"/>
+        </svg>
+      </div>
+      <div class="trust-bar-content">
+        <h3>Warranty Guaranteed</h3>
+        <p>Comprehensive coverage on all work</p>
+      </div>
+    </div>
+
+    <div class="trust-bar-item">
+      <div class="trust-icon">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none"
+          stroke="#C9A961" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+          <circle cx="9" cy="7" r="4"/>
+          <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+          <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+        </svg>
+      </div>
+      <div class="trust-bar-content">
+        <h3>Expert Team</h3>
+        <p>Skilled craftsmen with decades of experience</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- ================= End Trust Bar Section ================= -->
+
+<!-- ================= Services Section ================= -->
+<section id="services" class="services">
+    <div class="services-container">
+
+        <!-- Section Header -->
+        <div class="section-header">
+            <div class="accent-line"></div>
+            <h2>Our Services</h2>
+            <p>
+                From custom homes to commercial renovations, we bring expertise
+                and craftsmanship to every project.
+            </p>
+        </div>
+
+        <!-- Tabs -->
+        <div class="service-tabs">
+            <button class="tab-button active" data-tab="residential">Residential</button>
+            <button class="tab-button" data-tab="commercial">Commercial</button>
+        </div>
+
+        <!-- ================= Residential ================= -->
+        <div id="residential" class="service-category active">
+            <div class="services-grid">
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <span class="service-badge">Popular</span>
+                        <img src="basement reno pic.jpeg" alt="Basement Renovation">
+                    </div>
+                    <div class="service-content">
+                        <h3>Basement Renovation</h3>
+                        <p>Transform your basement into a functional, beautiful living space.</p>
+                        <a href="basement.html" class="service-link">Learn More →</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <span class="service-badge">Most Requested</span>
+                        <img src="kitchen3.jpeg" alt="Kitchen Renovation">
+                    </div>
+                    <div class="service-content">
+                        <h3>Kitchen Renovation</h3>
+                        <p>Create the kitchen of your dreams with modern design and layouts.</p>
+                        <a href="kitchenrenovation.html" class="service-link">Learn More →</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <span class="service-badge">Luxury</span>
+                        <img src="washroom2.jpeg" alt="Bathroom Renovation">
+                    </div>
+                    <div class="service-content">
+                        <h3>Bathroom Renovation</h3>
+                        <p>Stylish, comfortable bathrooms with premium finishes.</p>
+                        <a href="bathroomreno.html" class="service-link">Learn More →</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <span class="service-badge">All-In-One</span>
+                        <img src="design1build.jpeg" alt="Design & Build">
+                    </div>
+                    <div class="service-content">
+                        <h3>Design & Build</h3>
+                        <p>End-to-end design and construction services.</p>
+                        <a href="design&build.html" class="service-link">Learn More →</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <span class="service-badge">Premium</span>
+                        <img src="custom home.jpeg" alt="Custom Homes">
+                    </div>
+                    <div class="service-content">
+                        <h3>Custom Homes</h3>
+                        <p>Build your dream home from the ground up.</p>
+                        <a href="customehomes.html" class="service-link">Learn More →</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <span class="service-badge">Outdoor</span>
+                        <img src="home addition.jpg" alt="Home Addition">
+                    </div>
+                    <div class="service-content">
+                        <h3>Home Addition</h3>
+                        <p>Expand your living space with seamless, stylish additions that feel like part of your home.</p>
+                        <a href="backyardreno.html" class="service-link">Learn More →</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ================= Commercial ================= -->
+        <div id="commercial" class="service-category">
+            <div class="services-grid">
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <span class="service-badge">Professional</span>
+                        <img src="comm 1.jpeg" alt="Commercial Renovation">
+                    </div>
+                    <div class="service-content">
+                        <h3>Commercial & Office Renovations</h3>
+                        <p>Professional renovations for offices, retail spaces, and general commercial environments.</p>
+                        <a href="commerical&officereno.html" class="service-link">Learn More →</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <span class="service-badge">Specialized</span>
+                        <img src="health 2.jpeg" alt="Clinic & Pharmacy Renovation">
+                    </div>
+                    <div class="service-content">
+                        <h3>Healthcare Renovations</h3>
+                        <p>Clinic, pharmacy, and medical renovations designed to meet all regulatory requirements.</p>
+                        <a href="healthcarereno.html" class="service-link">Learn More →</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <span class="service-badge">Corporate/Hospitality</span>
+                        <img src="restraunt reno.webp" alt="Office Renovation">
+                    </div>
+                    <div class="service-content">
+                        <h3>Hospitality & Restaurant Renovations</h3>
+                        <p>Restaurant and hospitality renovations focused on guest experience, flow, and brand identity.</p>
+                        <a href="hospitality&restrauntreno.html" class="service-link">Learn More →</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+<!-- ================= End Services Section ================= -->
+
+<!-- ================= Projects Section ================= -->
+<section class="projects-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Projects</h2>
+                <p>Explore our portfolio of exceptional properties and transformative renovations that showcase our commitment to excellence.</p>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="blue kitchen.jpeg" alt="Blue Kitchen" class="project-image">
+                    <div class="project-overlay">
+                        <div class="project-name">Navy & White Kitchen</div>
+                        <div class="project-type">Modern Residential</div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="reception.jpeg" alt="Contemporary Home" class="project-image">
+                    <div class="project-overlay">
+                    <div class="project-name">Marble & Wood Reception</div>
+                    <div class="project-type">Commercial Interior</div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="custom home.jpeg" alt="Estate Property" class="project-image">
+                    <div class="project-overlay">
+                    <div class="project-name">Mansard Estate</div>
+                    <div class="project-type">Custom Home Build</div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="blue cabinet.jpeg" alt="Modern Architecture" class="project-image">
+                    <div class="project-overlay">
+                    <div class="project-name">Navy Butler's Pantry</div>
+                    <div class="project-type">Custom Millwork</div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="washroom 1.jpeg" alt="Luxury Interior" class="project-image">
+                    <div class="project-overlay">
+                    <div class="project-name">Gold & Grey Bathroom</div>
+                    <div class="project-type">Full Bathroom Remodel</div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="kitchen2.jpeg" alt="Contemporary Living" class="project-image">
+                    <div class="project-overlay">
+                    <div class="project-name">Grey Shaker Kitchen</div>
+                    <div class="project-type">Kitchen Renovation</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-container">
+                <a href="portfolio.html" class="cta-button">View Full Portfolio</a>
+            </div>
+        </div>
+    </section>
+<!-- ================= End Projects Section ================= -->
+
+<!-- ================= Why Choose Us ================= -->
+<section class="why-section style-luxury">
+    <div class="container">
+        <div class="section-header">
+            <h2>Why Choose Signature One</h2>
+            <p>We bring decades of expertise, unwavering commitment to quality, and personalized service to every project, ensuring your vision becomes reality.</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="icon-wrapper">⭐</div>
+                <h3 class="feature-title">Premium Quality</h3>
+                <p class="feature-description">We use only the finest materials and skilled craftsmen to deliver exceptional results that stand the test of time.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon-wrapper">🎯</div>
+                <h3 class="feature-title">On-Time Delivery</h3>
+                <p class="feature-description">Our proven project management ensures your renovation is completed on schedule without compromising quality.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon-wrapper">💎</div>
+                <h3 class="feature-title">Expert Design</h3>
+                <p class="feature-description">Our design team creates custom solutions that perfectly blend functionality with aesthetic excellence.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon-wrapper">🏆</div>
+                <h3 class="feature-title">Award-Winning Team</h3>
+                <p class="feature-description">Recognized industry leaders with a track record of delivering outstanding residential and commercial projects.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon-wrapper">🤝</div>
+                <h3 class="feature-title">Transparent Process</h3>
+                <p class="feature-description">Clear communication and detailed updates keep you informed at every stage of your project journey.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon-wrapper">✅</div>
+                <h3 class="feature-title">Full Warranty</h3>
+                <p class="feature-description">Comprehensive warranty coverage and dedicated after-service support for complete peace of mind.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ================= End Why Choose Us ================= -->
+
+<!-- ================= Testimonials ================= -->
+ <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Clients Say</h2>
+                <p>Don't just take our word for it. Hear from homeowners and businesses who trusted us with their most important projects.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">
+                        Signature One transformed our outdated basement into a stunning entertainment space. The attention to detail and quality of work exceeded our expectations. They completed everything on time and on budget!
+                    </p>
+                    <div class="client-info">
+                        <div class="client-avatar">MJ</div>
+                        <div class="client-details">
+                            <div class="client-name">Michael & Jennifer Torres</div>
+                            <div class="client-project">Basement Renovation</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">
+                        From design to completion, the team was professional and communicative. Our new kitchen is absolutely gorgeous and so functional. Best decision we made for our home!
+                    </p>
+                    <div class="client-info">
+                        <div class="client-avatar">SP</div>
+                        <div class="client-details">
+                            <div class="client-name">Sarah Patterson</div>
+                            <div class="client-project">Kitchen Renovation</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">
+                        Building our custom home with Signature One was a dream come true. They listened to our vision and brought it to life with exceptional craftsmanship. We couldn't be happier!
+                    </p>
+                    <div class="client-info">
+                        <div class="client-avatar">DL</div>
+                        <div class="client-details">
+                            <div class="client-name">David & Lisa Chen</div>
+                            <div class="client-project">Custom Home Build</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">
+                        Our restaurant renovation was complex, but Signature One handled every challenge with expertise. The new space has completely elevated our customer experience. Highly recommend!
+                    </p>
+                    <div class="client-info">
+                        <div class="client-avatar">AR</div>
+                        <div class="client-details">
+                            <div class="client-name">Antonio Rodriguez</div>
+                            <div class="client-project">Restaurant Renovation</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">
+                        The team renovated our master bathroom and it's now our favorite room in the house. Beautiful design, quality materials, and they kept the workspace clean throughout the project.
+                    </p>
+                    <div class="client-info">
+                        <div class="client-avatar">EK</div>
+                        <div class="client-details">
+                            <div class="client-name">Emily Kim</div>
+                            <div class="client-project">Bathroom Renovation</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">
+                        Our office renovation modernized our workspace perfectly. Signature One understood our business needs and delivered a professional environment that our team loves. Excellent work!
+                    </p>
+                    <div class="client-info">
+                        <div class="client-avatar">JM</div>
+                        <div class="client-details">
+                            <div class="client-name">James Mitchell</div>
+                            <div class="client-project">Office Renovation</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="trust-badge">
+                <div class="trust-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">200+</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Client Satisfaction</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">13+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- ================= END Testimonials ================= -->
+
+<!-- ================= PROCESS SECTION ================= -->
+<section class="process-section">
+    <div class="process-container">
+        
+        <!-- Section Header -->
+        <div class="section-header">
+            <div class="accent-line"></div>
+            <h2>Our Process</h2>
+            <p>From initial consultation to final walkthrough, we guide you through every step with clarity and professionalism.</p>
+        </div>
+
+        <!-- Process Steps -->
+        <div class="process-grid">
+            
+            <div class="process-step">
+                <div class="step-number">01</div>
+                <h3>Initial Consultation</h3>
+                <p>We meet with you to understand your vision, needs, and budget. This is where your dream project begins to take shape.</p>
+            </div>
+
+            <div class="process-step">
+                <div class="step-number">02</div>
+                <h3>Design & Planning</h3>
+                <p>Our expert team creates detailed designs and plans, ensuring every element aligns with your goals and local regulations.</p>
+            </div>
+
+            <div class="process-step">
+                <div class="step-number">03</div>
+                <h3>Proposal & Agreement</h3>
+                <p>We provide a transparent proposal with detailed costs and timelines. Once approved, we formalize the partnership.</p>
+            </div>
+
+            <div class="process-step">
+                <div class="step-number">04</div>
+                <h3>Construction</h3>
+                <p>Our skilled craftsmen bring your project to life with precision and care, keeping you updated at every milestone.</p>
+            </div>
+
+            <div class="process-step">
+                <div class="step-number">05</div>
+                <h3>Quality Control</h3>
+                <p>We conduct rigorous inspections to ensure every detail meets our high standards and your expectations.</p>
+            </div>
+
+            <div class="process-step">
+                <div class="step-number">06</div>
+                <h3>Final Walkthrough</h3>
+                <p>We walk you through the completed project, address any concerns, and ensure your complete satisfaction.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- ================= END PROCESS SECTION ================= -->
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+    <div class="footer-container">
+        
+        <!-- Footer Top -->
+        <div class="footer-top">
+            
+            <!-- Company Info -->
+            <div class="footer-column">
+                <div class="clear logo.png">SIGNATURE ONE</div>
+                <p class="footer-tagline">Building dreams into reality, one signature project at a time.</p>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/people/Signature-One-Contracting/100063580717025/?mibextid=wwXIfr&rdid=jcRSrls8MywsdIPL&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1aNEBbf62S%2F%3Fmibextid%3DwwXIfr" class="social-link" aria-label="Facebook">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                            </svg>
+                    </a>
+                    <a href="https://www.instagram.com/signatureone.contracting?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="social-link" aria-label="Instagram">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                        </svg>
+                    </a>
+                    <a href="https://wa.me/16475090653" class="social-link" aria-label="WhatsApp" target="_blank">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about us.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Services -->
+            <div class="footer-column">
+                <h4>Our Services</h4>
+                <ul class="footer-links">
+                    <li><a href="basement.html">Basement Renovation</a></li>
+                    <li><a href="kitchenrenovation.html">Kitchen Renovation</a></li>
+                    <li><a href="bathroomreno.html">Bathroom Renovation</a></li>
+                    <li><a href="customehomes.html">Custom Homes</a></li>
+                    <li><a href="services.html">Commercial Projects</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="footer-column">
+                <h4>Contact Us</h4>
+                <ul class="footer-contact">
+                    <li>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <span>1399 Rennie Street, <br>Oshawa, ON L1K 0H1</span>
+                    </li>
+                    <li>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        <a href="tel:+16475090653">(647) 509-0653</a>
+                    </li>
+                    <li>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                        <a href="mailto:info@signatureone.com">info@signatureone.com</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <p>&copy; 2025 Signature One Construction. All rights reserved.</p>
+        <div class="footer-legal">
+         <span>Powered and Created by</span>
+          <a href="https://wa.me/12899285220" target="_blank" rel="noopener noreferrer">
+        MB WEB STUDIO
+            </a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+<!-- ================= END FOOTER ================= -->
+
+
+<script src="services-tabs.js"></script>
+</body>
+</html>
